@@ -9,6 +9,10 @@
 
 This first-person OpenXR build improves startup recovery. If INSIDE closed early during a previous launch, the launcher can offer a Steam setup route while preserving your existing launch command.
 
+[![INSIDE VR launcher with Play and Hands controls](assets/launcher.png)](assets/launcher.png)
+
+*INSIDE VR launcher with Play and Hands controls.*
+
 ### Getting started
 
 Start Steam and make sure your copy of INSIDE launches normally. Open the portable VR launcher, select your installed `INSIDE.exe` if needed and follow the Steam prompt if one appears. Keep the launcher in its own writable folder.
